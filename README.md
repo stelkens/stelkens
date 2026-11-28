@@ -5,7 +5,7 @@
 
 ### Software Developer in Progress | 42 Berlin
 
-*Building, learning, failing, nerding and continuously finding solutions through code.“*
+*Building, learning, failing, nerding and continuously finding solutions through code.*
 
 <br>
 
