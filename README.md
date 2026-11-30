@@ -26,6 +26,7 @@ My background combines computer science, cognitive science and humanities. I enj
 
 - 🎓 Software Development at 42 Berlin
 - 💻 Focus on C, C++ and systems programming
+- 🤖 Exploring AI-assisted software development and Python applications
 - 🐧 Working with Linux, Git and Bash
 - 🧠 Interested in algorithms, software architecture and problem-solving
 - 🌍 Based in Berlin, Germany
@@ -45,8 +46,9 @@ My background combines computer science, cognitive science and humanities. I enj
 | C | Linux |
 | C++ | Git |
 | Go | Bash / Shell |
-| Lisp | Microsoft Office |
-| ACT-R | MS Project |
+| Python (AI-assisted development) | Streamlit |
+| Lisp | ACT-R |
+| MS Project |
 
 </td>
 <td width="50%" valign="top">
@@ -88,6 +90,7 @@ B.A. Ethnology & Cognitive Science · 2016 – 2020
 - Algorithms and data structures
 - Software engineering
 - Systems programming
+- Python and AI-assisted application development
 
 ---
 
