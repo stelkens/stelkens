@@ -100,7 +100,7 @@ B.A. Ethnology & Cognitive Science · 2016 – 2020
 
 <br>
 
-*Always hyperfocused. Do not disturb :).*
+*Always hyperfocused.*
 
 </div>
 
