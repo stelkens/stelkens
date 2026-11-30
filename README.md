@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Turending Stelkens 👋
+# Hi, I'm Turending Stelkens
 
 ### Software Developer in Progress | 42 Berlin
 
@@ -24,12 +24,12 @@ I'm a software development student at **42 Berlin**, passionate about programmin
 
 My background combines computer science, cognitive science and humanities. I enjoy approaching complex problems from different perspectives and continuously expanding my technical skills.
 
-- 🎓 Software Development at 42 Berlin
-- 💻 Focus on C, C++ and systems programming
-- 🤖 Exploring AI-assisted software development and Python applications
-- 🐧 Working with Linux, Git and Bash
-- 🧠 Interested in algorithms, software architecture and problem-solving
-- 🌍 Based in Berlin, Germany
+- Software Development at 42 Berlin
+- Focus on C, C++ and systems programming
+- Exploring AI-assisted software development and Python applications
+- Working with Linux, Git and Bash
+- Interested in algorithms, software architecture and problem-solving
+- Based in Berlin, Germany
 
 ---
 
