@@ -48,7 +48,7 @@ My background combines computer science, cognitive science and humanities. I enj
 | Go | Bash / Shell |
 | Python (AI-assisted development) | Streamlit |
 | Lisp | ACT-R |
-| | MS Project |
+| JavaScript | MS Project |
 
 </td>
 <td width="50%" valign="top">
