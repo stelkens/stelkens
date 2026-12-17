@@ -40,7 +40,11 @@ My background combines computer science, cognitive science and humanities. I enj
 
 ---
 
-## 🛠️ Technical Skills & Languages
+## Currently building 
+
+[turtlex](https://stelkens.github.io/turtlex/), a Wordle-style vocabulary trainer.
+
+## Technical Skills & Languages
 
 <table>
 <tr>
@@ -78,7 +82,7 @@ My background combines computer science, cognitive science and humanities. I enj
 
 ---
 
-## 📚 Education
+## Education
 
 **42 Berlin**  
 Software Development · 2025 – Present
@@ -91,7 +95,7 @@ B.A. Ethnology & Cognitive Science · 2016 – 2020
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Advanced C and C++ programming
 - Algorithms and data structures
